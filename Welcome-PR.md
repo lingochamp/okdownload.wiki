@@ -14,3 +14,9 @@ in shortly:
 - if you want to commit some logic just on demo project: `demo: bla bla bla`
 - if you want to commit some logic improve performance: `prefs: bla bla bla`
 - if you want to commit some logic just on test: `tests: bla bla bla`
+
+#### Helpful explain
+
+![][check_before_chain_img]
+
+[check_before_chain_img]: https://github.com/lingochamp/okdownload/raw/master/art/check_before_chain.png
