@@ -1,5 +1,7 @@
-[Home](https://github.com/lingochamp/okdownload/wiki)
-[Why Choose OkDownload](https://github.com/lingochamp/okdownload/wiki/Why-choose-OkDownload)
+#### Main
+
+- [Home](https://github.com/lingochamp/okdownload/wiki)
+- [Why Choose OkDownload](https://github.com/lingochamp/okdownload/wiki/Why-choose-OkDownload)
 
 #### Sample Use
 
