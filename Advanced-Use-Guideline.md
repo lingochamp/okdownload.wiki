@@ -60,3 +60,29 @@ DownloadListener combinedListener = new DownloadListenerBunch.Builder()
 DownloadTask task = new DownloadTask.build(url, file).build();
 task.enqueue(combinedListener);
 ```
+
+### V. Dynamic Change Listener For tasks
+
+```java
+// all attach or detach is based on the id of Task in fact. 
+UnifiedListenerManager manager = new UnifiedListenerManager();
+
+DownloadListener listener1 = new DownloadListener1();
+DownloadListener listener2 = new DownloadListener2();
+DownloadListener listener3 = new DownloadListener3();
+DownloadListener listener4 = new DownloadListener4();
+
+DownloadTask task = new DownloadTask.build(url, file).build();
+
+manager.attachListener(task, listener1);
+manager.attachListener(task, listener2);
+
+manager.enqueueTaskWithUnifiedListener(task, listener3);
+
+manager.attachListener(task, listener4);
+
+manager.detachListener(listener1);
+manager.detachListener(task, listener2);
+manager.detachListener(task, listener3);
+manager.detachListener(task, listener4);
+```
