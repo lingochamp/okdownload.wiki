@@ -45,3 +45,18 @@ int waitingTaskCount = serialQueue.getWaitingTaskCount();
 
 DownloadTask[] discardTasks = serialQueue.shutdown();
 ```
+
+### IV. Combine Several DownloadListeners
+
+```java
+DownloadListener listener1 = new DownloadListener1();
+DownloadListener listener2 = new DownloadListener2();
+
+DownloadListener combinedListener = new DownloadListenerBunch.Builder()
+                   .append(listener1)
+                   .append(listener2)
+                   .build();
+
+DownloadTask task = new DownloadTask.build(url, file).build();
+task.enqueue(combinedListener);
+```
