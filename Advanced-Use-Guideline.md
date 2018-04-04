@@ -1,0 +1,3 @@
+- [Debug OkDownload](https://github.com/lingochamp/okdownload/wiki/Debug-OkDownload)
+- [Global Control](https://github.com/lingochamp/okdownload/wiki/Global-Control)
+- [Injection Component](https://github.com/lingochamp/okdownload/wiki/Injection-Component)
