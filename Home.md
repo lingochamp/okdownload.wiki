@@ -4,6 +4,8 @@ Welcome to the okdownload wiki!
 
 ## Import okdownload through gradle
 
+> If you import component library it would be enabled by default, such as you import `okhttp` with `implementation "com.liulishuo.okdownload.okhttp:1.0.0"` on the gradle file, then okdownload will find it and enable okhttp as default for okdownload.
+
 ```
 // core
 com.liulishuo.okdownload:okdownload:{latest_version}
