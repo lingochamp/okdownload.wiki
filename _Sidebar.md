@@ -3,7 +3,7 @@
 - [Home](https://github.com/lingochamp/okdownload/wiki)
 - [Why Choose OkDownload](https://github.com/lingochamp/okdownload/wiki/Why-choose-OkDownload)
 
-#### Sample Use
+#### Simple Use
 
 - [Task Start and Cancel](https://github.com/lingochamp/okdownload/wiki/Task-start-and-cancel)
 - [Queue Build, Start and Stop](https://github.com/lingochamp/okdownload/wiki/Queue-build,-start-and-stop)
