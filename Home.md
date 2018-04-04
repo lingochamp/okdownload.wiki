@@ -1,16 +1,27 @@
-Welcome to the okdownload wiki!
+Welcome to the okdownload wiki, you can import okdownload through gradle:
 
-![][check_before_chain_img]
+```
+// core
+com.liulishuo.okdownload:okdownload:{latest_version}
+// provide sqlite to store breakpoints
+com.liulishuo.okdownload:sqlite:{latest_version}
+// provide okhttp to connect to backend
+com.liulishuo.okdownload:okhttp:{latest_version}
+```
 
+Snapshots of the development version are available in [Sonatype's `snapshots` repository](https://oss.sonatype.org/content/repositories/snapshots/), you can include on your gradle project through:
 
-[okdownload_svg]: https://img.shields.io/badge/Android-Okdownload-green.svg
-[sample_home_img]: https://github.com/lingochamp/okdownload/raw/master/art/sample-home.jpeg
-[single_download_img]: https://github.com/lingochamp/okdownload/raw/master/art/single-download.gif
-[each_block_progress_img]: https://github.com/lingochamp/okdownload/raw/master/art/each-block-progress.gif
-[bunch_download_img]: https://github.com/lingochamp/okdownload/raw/master/art/bunch-download.gif
-[queue_download_img]: https://github.com/lingochamp/okdownload/raw/master/art/queue-download.gif
-[listener_img]: https://github.com/lingochamp/okdownload/raw/master/art/listener.png
-[check_before_chain_img]: https://github.com/lingochamp/okdownload/raw/master/art/check_before_chain.png
-[build_status_svg]: https://travis-ci.org/lingochamp/okdownload.svg?branch=master
-[build_status_link]: https://travis-ci.org/lingochamp/okdownload
-[okcat_img]: https://github.com/lingochamp/okdownload/raw/master/art/okcat.png
+```groovy
+repositories {
+    maven { url "https://oss.sonatype.org/content/repositories/snapshots/" }
+}
+```
+
+```groovy
+// core
+com.liulishuo.okdownload:okdownload:1.0.0-SNAPSHOT
+// provide sqlite to store breakpoints
+com.liulishuo.okdownload:sqlite:1.0.0-SNAPSHOT
+// provide okhttp to connect to backend
+com.liulishuo.okdownload:okhttp:1.0.0-SNAPSHOT
+```
