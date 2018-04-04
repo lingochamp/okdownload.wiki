@@ -1,4 +1,4 @@
-### WHY REWRITE DOWNLOADER
+### Why Rewrite FileDownloader
 
 In fact OkDownload is FileDownloader2, which extends all benefits from FileDownloader2 and beyond.
 
