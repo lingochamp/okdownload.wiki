@@ -1,3 +1,5 @@
+Normally you can get state and info on `DownloadListener`.
+
 #### 1. Get download state beyond listener
 
 ```java
