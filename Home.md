@@ -1,6 +1,5 @@
 Welcome to the okdownload wiki!
 
-![][listener_img]
 ![][check_before_chain_img]
 
 
