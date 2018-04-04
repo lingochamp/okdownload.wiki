@@ -9,6 +9,7 @@ DownloadDispatcher.setMaxParallelRunningCount(3);
 
 RemitStoreOnSQLite.setRemitToDBDelayMillis(3000);
 ```
+
 ### II. Injection Component
 
 If you want to inject your components, please invoke following method before you using OkDownload:
@@ -25,4 +26,22 @@ OkDownload.Builder builder = new OkDownload.Builder(context)
         .monitor(monitor);
 
 OkDownload.setSingletonInstance(builder.build());
+```
+
+### III. Dynamic Serial Queue
+
+```java
+DownloadSerialQueue serialQueue = new DownloadSerialQueue(commonListener);
+
+serialQueue.enqueue(task1);
+serialQueue.enqueue(task2);
+
+serialQueue.pause();
+
+serialQueue.resume();
+
+int workingTaskId = serialQueue.getWorkingTaskId();
+int waitingTaskCount = serialQueue.getWaitingTaskCount();
+
+DownloadTask[] discardTasks = serialQueue.shutdown();
 ```
