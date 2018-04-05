@@ -15,6 +15,9 @@ task.enqueue(listener);
 
 // cancel
 task.cancel();
+
+// execute task synchronized
+task.execute(listener);
 ```
 
 #### 2. Start tasks
