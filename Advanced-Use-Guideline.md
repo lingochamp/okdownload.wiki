@@ -79,12 +79,12 @@ DownloadTask task = new DownloadTask.build(url, file).build();
 manager.attachListener(task, listener1);
 manager.attachListener(task, listener2);
 
+manager.detachListener(task, listener2);
+
+// all listeners added for this task will be removed when task is end.
+manager.addAutoRemoveListenersWhenTaskEnd(task.getId());
+
 manager.enqueueTaskWithUnifiedListener(task, listener3);
 
 manager.attachListener(task, listener4);
-
-manager.detachListener(listener1);
-manager.detachListener(task, listener2);
-manager.detachListener(task, listener3);
-manager.detachListener(task, listener4);
 ```
