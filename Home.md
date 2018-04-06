@@ -13,7 +13,8 @@ Welcome to the okdownload wiki!
 com.liulishuo.okdownload:okdownload:{latest_version}
 // provide sqlite to store breakpoints
 com.liulishuo.okdownload:sqlite:{latest_version}
-// provide okhttp to connect to backend, and then please import okhttp dependencies by yourself
+// provide okhttp to connect to backend
+// and then please import okhttp dependencies by yourself
 com.liulishuo.okdownload:okhttp:{latest_version}
 ```
 
@@ -27,9 +28,9 @@ repositories {
 
 ```groovy
 // core
-com.liulishuo.okdownload:okdownload:1.0.0-SNAPSHOT
+com.liulishuo.okdownload:okdownload:1.0.1-SNAPSHOT
 // provide sqlite to store breakpoints
-com.liulishuo.okdownload:sqlite:1.0.0-SNAPSHOT
+com.liulishuo.okdownload:sqlite:1.0.1-SNAPSHOT
 // provide okhttp to connect to backend
-com.liulishuo.okdownload:okhttp:1.0.0-SNAPSHOT
+com.liulishuo.okdownload:okhttp:1.0.1-SNAPSHOT
 ```
