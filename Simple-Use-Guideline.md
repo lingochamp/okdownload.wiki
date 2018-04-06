@@ -80,10 +80,14 @@ task.getTag(xxx);
 #### 2. Get BreakpointInfo beyond listener
 
 ```java
+// Note: the info will be deleted since task is completed download for data health lifecycle
 BreakpointInfo info = OkDownload.with().breakpointStore().get(it);
 
 info = StatusUtil.getCurrentInfo(url, parentPath, null);
 info = StatusUtil.getCurrentInfo(url, parentPath, filename);
+
+// Since okdownload v1.0.1-SNAPSHOT
+info = task.getInfo();
 ```
 
 ### IV. Listener
