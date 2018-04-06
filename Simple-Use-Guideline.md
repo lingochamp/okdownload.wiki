@@ -87,6 +87,7 @@ info = StatusUtil.getCurrentInfo(url, parentPath, null);
 info = StatusUtil.getCurrentInfo(url, parentPath, filename);
 
 // Since okdownload v1.0.1-SNAPSHOT
+// the info reference will be cached on the task refrence even if the task is completed download.
 info = task.getInfo();
 ```
 
