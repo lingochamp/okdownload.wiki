@@ -59,7 +59,7 @@ In fact, OkDownload is FileDownloader2, which extends all benefits from FileDown
 - [x] Support only download on Wi-Fi network type
 - [x] Support control the whole queue size of running task on `DownloadDispatcher` with `DownloadDispatcher.setMaxParallelRunningCount`
 - [x] Provide `DownloadSerialQueue` to control dynamic serial download queue.
-- [] Provide `DownloadQueueListener` to listen to the process of a bunch of tasks
+- [x] Provide `DownloadContextListener` to listen to the process of a bunch of tasks -- since v1.0.1-SNAPSHOT
 - [x] Support `RemitStoreOnSQLite` to cover the case of many small tasks raise many useless database operations.
 - [x] Support split any count of the block to download one task
 - [x] Design as light as possible to download without drop performance
