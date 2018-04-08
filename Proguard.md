@@ -1,8 +1,8 @@
-#### If you only use `com.liulishuo.okdownload:okdownload`
+### 1. If you only use `com.liulishuo.okdownload:okdownload`
 
 There aren't any proguard rules required.
 
-#### If you are using `com.liulishuo.okdownload:okhttp` and `okhttp3`
+### 2. If you are using `com.liulishuo.okdownload:okhttp` and `okhttp3`
 
 First of all, please don't forget to add [okhttp proguard rules](https://github.com/square/okhttp#proguard) first, and then add following proguard rules:
 
@@ -10,7 +10,7 @@ First of all, please don't forget to add [okhttp proguard rules](https://github.
 -keepnames class com.liulishuo.okdownload.core.connection.DownloadOkHttp3Connection
 ```
 
-#### If you are using `com.liulishuo.okdownload:sqlite`
+### 3. If you are using `com.liulishuo.okdownload:sqlite`
 
 Please add following proguard rules:
 
