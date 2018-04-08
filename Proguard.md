@@ -26,26 +26,22 @@ Please add following proguard rules:
 So if you are using all okdownload provided components and okhttp3 on your project like [sample project](https://github.com/lingochamp/okdownload/tree/master/sample), just added following rules:
 
 ```
-# ------- because of we using okhttp on sample ----
-# https://github.com/square/okhttp/#proguard
+# okhttp https://github.com/square/okhttp/#proguard
 -dontwarn okhttp3.**
 -dontwarn okio.**
 -dontwarn javax.annotation.**
 -dontwarn org.conscrypt.**
 # A resource is loaded with a relative path so the package of this class must be preserved.
 -keepnames class okhttp3.internal.publicsuffix.PublicSuffixDatabase
-# ------- end okhttp proguard rules ----
 
-# ------- because of we using com.liulishuo.okdownload:okhttp on sample ----
+# okdownload:okhttp
 -keepnames class com.liulishuo.okdownload.core.connection.DownloadOkHttp3Connection
-# ------- end com.liulishuo.okdownload:okhttp proguard rules ----
 
-# ------- because of we using com.liulishuo.okdownload:sqlite on sample ----
+# okdownload:sqlite
 -keep class com.liulishuo.okdownload.core.breakpoint.BreakpointStoreOnSQLite {
         public com.liulishuo.okdownload.core.breakpoint.DownloadStore createRemitSelf();
         public com.liulishuo.okdownload.core.breakpoint.BreakpointStoreOnSQLite(android.content.Context);
 }
-# ------- end com.liulishuo.okdownload:sqlite proguard rules ----
 ```
 
 ---
