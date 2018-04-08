@@ -9,4 +9,5 @@
 
 - [Welcome PR](https://github.com/lingochamp/okdownload/wiki/Welcome-PR)
 - [Debug OkDownload](https://github.com/lingochamp/okdownload/wiki/Debug-OkDownload)
+- [Proguard Rules](https://github.com/lingochamp/okdownload/wiki/Proguard)
 - [QA](https://github.com/lingochamp/okdownload/wiki/QA)
