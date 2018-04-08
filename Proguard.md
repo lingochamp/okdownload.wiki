@@ -1,6 +1,6 @@
 #### If you only use `com.liulishuo.okdownload:okdownload`
 
-there aren't any proguard rules required.
+There aren't any proguard rules required.
 
 #### If you are using `com.liulishuo.okdownload:okhttp` and `okhttp3`
 
