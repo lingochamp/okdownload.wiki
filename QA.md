@@ -34,3 +34,7 @@ On the FileDownloader the `reuse` and cache too many references on task are very
 So, on the okdownload, the task will force on its profile.
 
 But we also provide many convenient ways for you to cache download size or total size. the normal case is you can get them from `DownloadListener` or its `BreakpointInfo`(because you can touch database data `BreakpointInfo` and you also can get its data reference on the database from `OkDownload.with().breakpoint().get(id)` or from `DownloadListener` callback, so you can get those size from it); but you also can use `DownloadTask#addTag` or `DownloadTask#setTag` to cache it to the `DownloadTask` each time on callbacks of `DownloadListener`, then get them from `DownloadTask#getTag`.
+
+#### How to increase connection count for target task?
+
+Ref to [wiki](https://github.com/lingochamp/okdownload/wiki/Advanced-Use-Guideline#ii-injection-component), you just extend `DownloadStrategy` and overwrite the method of `DownloadStrategy#determineBlockCount`, and return which block count you want for the task.
