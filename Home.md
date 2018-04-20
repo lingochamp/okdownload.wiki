@@ -4,7 +4,7 @@ Welcome to the okdownload wiki!
 
 ## Import okdownload through gradle
 
-> If you import component library it would be enabled by default, such as you import `okhttp` with `implementation "com.liulishuo.okdownload.okhttp:1.0.0"` on the gradle file, then okdownload will find it and enable okhttp as default for okdownload.
+> If you import component library it would be enabled by default, such as you import `okhttp` with `implementation "com.liulishuo.okdownload.okhttp:1.0.1"` on the gradle file, then okdownload will find it and enable okhttp as default for okdownload.
 
 [ ![OkDownload](https://api.bintray.com/packages/jacksgong/maven/OkDownload/images/download.svg) ](https://bintray.com/jacksgong/maven/OkDownload/_latestVersion)
 
@@ -28,9 +28,9 @@ repositories {
 
 ```groovy
 // core
-com.liulishuo.okdownload:okdownload:1.0.1-SNAPSHOT
+com.liulishuo.okdownload:okdownload:1.0.2-SNAPSHOT
 // provide sqlite to store breakpoints
-com.liulishuo.okdownload:sqlite:1.0.1-SNAPSHOT
+com.liulishuo.okdownload:sqlite:1.0.2-SNAPSHOT
 // provide okhttp to connect to backend
-com.liulishuo.okdownload:okhttp:1.0.1-SNAPSHOT
+com.liulishuo.okdownload:okhttp:1.0.2-SNAPSHOT
 ```
