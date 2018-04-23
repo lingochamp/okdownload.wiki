@@ -43,4 +43,4 @@ Ref to [wiki](https://github.com/lingochamp/okdownload/wiki/Advanced-Use-Guideli
 
 ![](https://user-images.githubusercontent.com/6176417/39120446-0bcec766-4721-11e8-8bd7-c28f7f5ff3ca.png)
 
-- Chinease: https://github.com/lingochamp/okdownload/issues/39#issuecomment-383528575
+- Chinease: [中文解释](https://github.com/lingochamp/okdownload/issues/39#issuecomment-383528575)
