@@ -38,3 +38,9 @@ But we also provide many convenient ways for you to cache download size or total
 #### How to increase connection count for target task?
 
 Ref to [wiki](https://github.com/lingochamp/okdownload/wiki/Advanced-Use-Guideline#ii-injection-component), you just extend `DownloadStrategy` and overwrite the method of `DownloadStrategy#determineBlockCount`, and return which block count you want for the task.
+
+#### What is cancel real doing?
+
+![](https://user-images.githubusercontent.com/6176417/39120446-0bcec766-4721-11e8-8bd7-c28f7f5ff3ca.png)
+
+- Chinease: https://github.com/lingochamp/okdownload/issues/39#issuecomment-383528575
