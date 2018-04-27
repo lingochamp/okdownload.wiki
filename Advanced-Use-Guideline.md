@@ -98,16 +98,16 @@ DownloadTask.Builder builder = new DownloadTask.Builder(url, file);
 // Set the minimum internal milliseconds of progress callbacks to 100ms.(default is 3000)
 builder.setMinIntervalMillisCallbackProcess(100);
 
-// Set the priority of the task to 10, higher means less time to wait to download.(default is 0)
+// set the priority of the task to 10, higher means less time to wait to download.(default is 0)
 builder.setPriority(10);
 
-// Set the read buffer to 8192 bytes for the response input-stream.(default is 4096)
+// set the read buffer to 8192 bytes for the response input-stream.(default is 4096)
 builder.setReadBufferSize(8192);
 
-// Set the flush buffer to 32768 bytes for the buffered output-stream.(default is 16384)
+// set the flush buffer to 32768 bytes for the buffered output-stream.(default is 16384)
 builder.setFlushBufferSize(32768);
 
-// Set this task allow using 5 connections to download data.
+// set this task allow using 5 connections to download data.
 builder.setConnectionCount(5);
 
 // build the task.
