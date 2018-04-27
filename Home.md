@@ -28,9 +28,9 @@ repositories {
 
 ```groovy
 // core
-com.liulishuo.okdownload:okdownload:1.0.2-SNAPSHOT
+com.liulishuo.okdownload:okdownload:1.0.3-SNAPSHOT
 // provide sqlite to store breakpoints
-com.liulishuo.okdownload:sqlite:1.0.2-SNAPSHOT
+com.liulishuo.okdownload:sqlite:1.0.3-SNAPSHOT
 // provide okhttp to connect to backend
-com.liulishuo.okdownload:okhttp:1.0.2-SNAPSHOT
+com.liulishuo.okdownload:okhttp:1.0.3-SNAPSHOT
 ```
