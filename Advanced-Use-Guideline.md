@@ -109,4 +109,7 @@ builder.setFlushBufferSize(32768);
 
 // Set this task allow using 5 connections to download data.
 builder.setConnectionCount(5);
+
+// build the task.
+DownloadTask task = builder.build();
 ```
