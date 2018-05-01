@@ -10,6 +10,8 @@ DownloadDispatcher.setMaxParallelRunningCount(3);
 RemitStoreOnSQLite.setRemitToDBDelayMillis(3000);
 
 OkDownload.with().downloadDispatcher().cancelAll();
+
+OkDownload.with().breakpointStore().remove(taskId);
 ```
 
 ### II. Injection Component
