@@ -115,3 +115,7 @@ builder.setConnectionCount(5);
 // build the task.
 DownloadTask task = builder.build();
 ```
+
+---
+
+If there are some special url need to be downloaded please move to [here](https://github.com/lingochamp/okdownload/wiki/Special-Case).
