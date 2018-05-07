@@ -1,4 +1,4 @@
-## The URL response instance-length is dynamic but valid for each block
+## The URL response instance-length is dynamic but not chunked
 
 ![](https://user-images.githubusercontent.com/6176417/39394485-229c8c84-4b05-11e8-9d10-1d8c6f728f8e.png)
 
