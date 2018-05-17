@@ -34,3 +34,11 @@ com.liulishuo.okdownload:sqlite:1.0.3-SNAPSHOT
 // provide okhttp to connect to backend
 com.liulishuo.okdownload:okhttp:1.0.3-SNAPSHOT
 ```
+
+### Attension
+
+If you are using `com.liulishuo.okdownload:okhttp`, please import [okhttp](https://github.com/square/okhttp) by yourself, such as: 
+
+```
+implementation 'com.squareup.okhttp3:okhttp:3.10.0'
+```
