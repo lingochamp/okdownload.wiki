@@ -1,7 +1,7 @@
 It's very welcome your pull requests:
 
 - Comments as much as possible.
-- Commit message format follow: [AngularJS's commit message convention](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#-git-commit-guidelines)
+- Commit message format follow: [AngularJS's commit message convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#)
 - Cover the unit test for your change
 
 #### What is AngularJS's commit message convention?
