@@ -89,6 +89,7 @@ In fact, OkDownload is FileDownloader2, which extends all benefits from FileDown
 - [x] Support using OkHttp as connection handler with import `com.liulishuo.okdownload:okhttp`
 - [] Support using OkDownload on kotlin style such as DSL with import `okdownload-kotlin-enhance`
 - [] Provide Benchmark on `benchmark` application
+- [x] Provie FileDownloader Interface wrapper for okdownload
 - [x] Provide `connectionPool` library to maintain connection for default `DownloadUrlConnection` instead of disconnect each time
 - [x] Support set the count of connection for each task through `DownloadTask.Builder#setConnectionCount` directly
 - [x] Support set whether need to preallocate length for the file of each task through `DownloadTask.Builder#setPreAllocateLength` directly
