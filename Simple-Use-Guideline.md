@@ -81,7 +81,7 @@ task.getTag(xxx);
 
 ```java
 // Note: the info will be deleted since task is completed download for data health lifecycle
-BreakpointInfo info = OkDownload.with().breakpointStore().get(it);
+BreakpointInfo info = OkDownload.with().breakpointStore().get(id);
 
 info = StatusUtil.getCurrentInfo(url, parentPath, null);
 info = StatusUtil.getCurrentInfo(url, parentPath, filename);
