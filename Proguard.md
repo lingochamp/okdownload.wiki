@@ -45,3 +45,8 @@ So if you are using all okdownload provided components and okhttp3 on your proje
 ```
 
 ---
+
+```
+# Findbugs
+-dontwarn edu.umd.cs.findbugs.annotations.SuppressFBWarnings`
+```
