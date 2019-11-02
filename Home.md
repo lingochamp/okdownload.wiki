@@ -16,6 +16,10 @@ com.liulishuo.okdownload:sqlite:{latest_version}
 // provide okhttp to connect to backend
 // and then please import okhttp dependencies by yourself
 com.liulishuo.okdownload:okhttp:{latest_version}
+// provide interface to match filedownloader
+com.liulishuo.okdownload:filedownloader:{latest_version}
+// provide interface for kotlin extension
+com.liulishuo.okdownload:ktx{latest_version}
 ```
 
 Snapshots of the development version are available in [Sonatype's `snapshots` repository](https://oss.sonatype.org/content/repositories/snapshots/), you can include on your gradle project through:
@@ -28,11 +32,11 @@ repositories {
 
 ```groovy
 // core
-com.liulishuo.okdownload:okdownload:1.0.4-SNAPSHOT
+com.liulishuo.okdownload:okdownload:1.0.7-SNAPSHOT
 // provide sqlite to store breakpoints
-com.liulishuo.okdownload:sqlite:1.0.4-SNAPSHOT
+com.liulishuo.okdownload:sqlite:1.0.7-SNAPSHOT
 // provide okhttp to connect to backend
-com.liulishuo.okdownload:okhttp:1.0.4-SNAPSHOT
+com.liulishuo.okdownload:okhttp:1.0.7-SNAPSHOT
 ```
 
 ### Attension
